@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vencimento Sem Juros: conta vencendo no feriado pode esperar?</title>
+<meta name="description" content="Conta de consumo, tributo, boleto ou fatura vencendo em feriado, fim de semana ou recesso bancario: descubra o dia seguro para pagar sem juros, com regra citada, fonte e data. Local, offline, sem cadastro.">
+<meta name="theme-color" content="#6d1f2c">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<script src="./frame-buster.js"></script>
+<script src="./observabilidade-ui.js"></script>
+<link rel="preload" href="./src/fonts/liberation-sans-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./src/fonts/liberation-sans-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./src/styles.css">
+<link rel="stylesheet" href="elevacao-a11y.css">
+<meta property="og:title" content="Vencimento Sem Juros">
+<meta property="og:description" content="O dia seguro para pagar conta que vence no feriado, com regra, fonte e data.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Vencimento Sem Juros", "url": "https://manoelvictord.github.io/vencimento-sem-juros/", "description": "Dia seguro para pagar conta vencendo em feriado ou recesso bancário, com fonte e data.", "inLanguage": "pt-BR", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="carne-topo">
+  <div class="carne-grade">
+    <div class="folha-carne" role="img" aria-label="Folha de carnê de pagamento com os dias do recesso: bancos fechados em 25 e 31 de dezembro e 1 de janeiro, e horário curto em 24 de dezembro">
+      <p class="folha-mes" aria-hidden="true">DEZEMBRO · RECESSO</p>
+      <ul class="folha-dias" aria-hidden="true">
+        <li><strong>24</strong><span>banco das 9h às 11h</span></li>
+        <li class="dia-fechado"><strong>25</strong><span>banco fechado</span></li>
+        <li class="dia-fechado"><strong>31</strong><span>banco fechado</span></li>
+        <li class="dia-fechado"><strong>01</strong><span>banco fechado</span></li>
+      </ul>
+      <p class="folha-canhoto" aria-hidden="true">canhoto · guarde o comprovante</p>
+    </div>
+    <div class="carne-texto">
+      <p class="carne-kicker">Recesso de fim de ano · Febraban, 20/12/2026</p>
+      <h1>Conta vencendo no feriado pode esperar?<span>Depende do tipo de conta.</span></h1>
+      <p class="carne-sub">No recesso, bancos fecham em <strong>25 e 31/12 e 01/01</strong> e abrem só das <strong>9h às 11h em 24/12</strong>. Conta de consumo e boleto, pela regra geral, esperam o dia útil seguinte sem juros. Tributo pede antecipação. Confira a sua conta e receba o dia seguro, a regra citada e um lembrete para o calendário.</p>
+      <nav class="carne-nav" aria-label="Navegação principal"><a href="#conferir">Conferir minha conta</a><a href="#salvos">Contas salvas</a><a href="#fontes">Fontes e datas</a></nav>
+    </div>
+  </div>
+</header>
+<main id="conteudo" class="coluna-carne">
+  <section id="conferir" class="folha" aria-labelledby="titulo-conferir">
+    <h2 id="titulo-conferir" class="titulo-secao">Conte a conta, linha por linha</h2>
+    <form id="form-conferencia" novalidate>
+      <ol class="linhas-carne">
+      <li class="linha-form"><fieldset class="campo-opcoes"><legend><span class="linha-num">1</span> Que tipo de conta é?</legend>
+        <label class="opcao"><input type="radio" name="tipoConta" value="consumo"> Conta de consumo (água, luz, telefone, internet)</label>
+        <label class="opcao"><input type="radio" name="tipoConta" value="tributo"> Tributo ou taxa do governo</label>
+        <label class="opcao"><input type="radio" name="tipoConta" value="boleto"> Boleto bancário comum</label>
+        <label class="opcao"><input type="radio" name="tipoConta" value="cartao"> Fatura de cartão de crédito</label></fieldset>
+        <button type="button" class="botao-ajuda" popovertarget="ajuda-duravel">Por que o tipo muda a regra?</button>
+        <div id="ajuda-duravel" popover class="ajuda-popover"><p>Consumo e boleto seguem a regra do dia útil seguinte sem acréscimo. Tributo, em geral, antecipa para o dia útil anterior. Fatura de cartão depende do contrato do emissor: na dúvida, antecipe.</p></div></li>
+      <li class="linha-form"><div class="campo"><label for="vencimento"><span class="linha-num">2</span> Qual é a data de vencimento impressa?</label>
+        <input id="vencimento" name="vencimento" type="date" autocomplete="off"><p class="ajuda">Use a data do documento, não a do seu salário.</p></div></li>
+      <li class="linha-form"><fieldset class="campo-opcoes"><legend><span class="linha-num">3</span> Como você pretende pagar?</legend>
+        <label class="opcao"><input type="radio" name="canal" value="app"> Aplicativo ou internet banking</label>
+        <label class="opcao"><input type="radio" name="canal" value="agencia"> Agência bancária</label>
+        <label class="opcao"><input type="radio" name="canal" value="loterica"> Casa lotérica ou correspondente</label>
+        <label class="opcao"><input type="radio" name="canal" value="debito-automatico"> Débito automático</label></fieldset></li>
+      <li class="linha-form"><div class="campo-duplo">
+        <div class="campo"><label for="descricao"><span class="linha-num">4</span> Nome da conta (opcional)</label><input id="descricao" name="descricao" type="text" maxlength="60" autocomplete="off" placeholder="ex.: conta de luz"></div>
+        <div class="campo"><label for="valor">Valor em reais (opcional)</label><input id="valor" name="valor" type="text" inputmode="decimal" maxlength="20" autocomplete="off" placeholder="ex.: 189,90"></div></div>
+        <p class="ajuda">Nome e valor só entram no lembrete e ficam neste aparelho. Nada é enviado para servidor nenhum.</p></li>
+      </ol>
+      <div class="saida-form"><p id="erro-form" class="erro" role="alert" hidden></p>
+      <button type="submit" class="botao-carne">Descobrir o dia seguro</button>
+      <button type="button" id="botao-exemplo" class="botao-secundario">Ver um exemplo</button></div>
+    </form>
+    <div id="resultado" aria-live="polite" aria-busy="false"><div class="estado-vazio" data-estado="vazio"><p>Nenhuma conferência ainda. Escolha o tipo de conta e a data de vencimento, e o dia seguro para pagar aparece aqui, com a regra citada.</p></div></div>
+  </section>
+  <section id="salvos" class="folha" aria-labelledby="titulo-salvos">
+    <h2 id="titulo-salvos" class="titulo-secao">Contas salvas neste aparelho</h2>
+    <p class="ajuda">Salvas só aqui, no seu navegador. Nada é enviado para servidor nenhum.</p>
+    <div id="lista-salvos"><p class="estado-vazio" data-estado="vazio">Nada salvo ainda. Faça uma conferência e toque em "Salvar esta conferência".</p></div>
+    <div class="acoes-salvos"><button type="button" id="exportar" class="botao-secundario">Exportar salvos (.json)</button>
+    <label class="botao-secundario rotulo-arquivo" for="importar">Importar salvos</label>
+    <input type="file" id="importar" accept="application/json,.json" class="oculto"></div>
+    <p id="erro-salvos" class="erro" role="alert" hidden></p>
+  </section>
+  <section id="fontes" class="folha" aria-labelledby="titulo-fontes">
+    <h2 id="titulo-fontes" class="titulo-secao">De onde vem cada regra</h2>
+    <ul class="fontes">
+      <li><strong>Febraban, 20/12/2026:</strong> bancos fechados em 25 e 31/12 e 01/01; em 24/12, das 9h às 11h no horário local; tributo antecipa, conta de consumo espera o dia útil seguinte.</li>
+      <li><strong>Lei 7.089/1983, art. 1º:</strong> conta de consumo vencendo em dia sem expediente bancário pode ser paga no primeiro dia útil seguinte sem acréscimo.</li>
+      <li><strong>Calendário de feriados nacionais 2026 e 2027</strong>, conferido em 31/12/2026. Feriado municipal não entra: antecipe se a sua cidade para.</li>
+    </ul>
+    <p class="aviso-educativo">Ferramenta educativa e gratuita, sem vínculo com banco, Febraban ou governo. Ela não paga a conta por você, não coleta dados e nunca pede senha, CPF ou cartão. Regras conferidas em 31/12/2026, válidas até 31/03/2027.</p>
+  </section>
+</main>
+<footer class="rodape"><p>Vencimento Sem Juros · projeto aberto, tudo local · <a href="https://github.com/ManoelVictorD/vencimento-sem-juros">código no GitHub</a></p></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p class="erro">O Vencimento Sem Juros precisa de JavaScript: toda a conferência é local, no seu aparelho.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
