@@ -67,9 +67,9 @@
 
 @layer componentes {
 :root {
-  --papel: #fdf6ec; --papel-cartao: #fffdf7; --tinta: #33231f; --tinta-suave: #6b5248;
-  --bordo: #6d1f2c; --bordo-claro: #f7e3e0; --verde: #2e6b34; --verde-fundo: #e4f0e2;
-  --laranja: #b3541e; --laranja-fundo: #fbeadd; --linha: #d9c3a5;
+  --papel: #fdf6ec; --papel-cartao: #fffdf7; --tinta: #33231f; --tinta-suave: #4f3a33;
+  --bordo: #6d1f2c; --bordo-claro: #f7e3e0; --verde: #1f5c28; --verde-fundo: #e4f0e2;
+  --laranja: #8f3f12; --laranja-fundo: #fbeadd; --linha: #d9c3a5;
   --fonte: "Liberation Sans", "Reserva", "Reserva Noto", system-ui, sans-serif;
   --s1: .5rem; --s2: 1rem; --s3: 1.5rem; --s4: 2.5rem;
   --r1: .5rem; --r2: 1rem; --texto: 1.0625rem; --titulo: 2.4rem; --sub: 1.25rem;
