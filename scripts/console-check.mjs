@@ -23,10 +23,10 @@ try {
   await pagina.click('#botao-exemplo');
   await pagina.waitForSelector('.veredito-cartao');
   const veredito = await pagina.textContent('.veredito-titulo');
-  if (!veredito.includes('DENTRO DO PRAZO')) mensagens.push(`veredito inesperado: ${veredito}`);
+  if (!veredito.includes('Pode pagar')) mensagens.push(`veredito inesperado: ${veredito}`);
   await pagina.click('text=Salvar esta conferência');
-  await pagina.waitForSelector('.salvo');
-  await pagina.click('.salvo >> text=Abrir');
+  await pagina.waitForSelector('.salvo-item');
+  await pagina.click('.salvo-item >> text=Abrir');
   await pagina.waitForSelector('.veredito-cartao');
 } finally {
   await navegador.close();
