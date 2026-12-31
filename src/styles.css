@@ -88,6 +88,7 @@ body { margin: 0; background: var(--papel); color: var(--tinta); font-family: va
 .folha-dias .dia-fechado strong { color: var(--bordo); }
 .folha-canhoto { color: var(--tinta-suave); font-size: .875rem; margin: var(--s2) 0 0; }
 .carne-kicker { letter-spacing: .1em; text-transform: uppercase; font-weight: 700; }
+.carne-topo .carne-kicker { color: var(--bordo-claro); }
 h1 { font-size: var(--titulo); line-height: 1.12; margin: var(--s1) 0; }
 h1 span { display: block; color: var(--bordo-claro); font-size: var(--sub); margin-top: var(--s1); }
 .carne-nav { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: var(--s3); }
