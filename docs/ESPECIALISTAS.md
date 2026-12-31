@@ -170,3 +170,14 @@ inexistente justificada.
 | ESP-06 Dados/BI | PASSA | Contrato de dados executável por teste de frescor, camada semântica com definição única das métricas locais e modelo lógico dimensional com variação lenta tipo 2 nas regras e fato sem fato na cobertura canal por motivo por tipo, em docs/DICIONARIO-DE-DADOS.md; warehouse físico N/A sem coleta nem BI |
 | ESP-07 Mobile/PWA | PASSA | Selo Badging com contagem real de salvos e detecção, persistência pedida ao salvar com aviso se negada, sincronização periódica com permissão consultada e piso de 24 horas, shortcuts e screenshots ativos; share_target N/A pelo vetor de forja e fila Background Sync N/A sem escrita para servidor, em docs/MOBILE.md e src/lib/pwa.js com teste |
 - Correção da varredura semanal de 28/12/2026 (frente B): captura real da interface embutida no README com texto alternativo descritivo, conferidos os caminhos das imagens; detector de sinais de padrão de IA rerodado onde aplicável, design e conteúdo aprovado preservados.
+
+# Especialistas e arsenal aplicado: vencimento-sem-juros
+
+Cadeia referência, decisão e evidência (reforço de 31/12/2026, arsenal é para aplicar). Referências de `referencias-github-arsenal.md` e da fila A108 de 31/12/2026.
+
+| Referência estudada | Decisão que ela sustentou | Evidência no produto |
+|---|---|---|
+| GoogleChrome/workbox (arsenal PWA) | offline de verdade com service worker e cache, sem depender de rede na hora de decidir | PWA local com histórico e .ics; gate visual no CI |
+| microsoft/playwright (arsenal Testes) | teste real no navegador, console e axe nas três larguras | workflow Gate visual e scripts de console/axe |
+
+Referência pertinente sem aplicação reprova e corrige na mesma passada. N/A só por superfície inexistente, nomeado no log do projeto.
