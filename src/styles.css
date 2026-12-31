@@ -141,7 +141,7 @@ input[type="date"], input[type="text"] { width: 100%; padding: .7rem; border: 1p
 @media (max-width: 48rem) { .carne-grade { grid-template-columns: 1fr; } .campo-duplo { grid-template-columns: 1fr; } h1 { font-size: 1.9rem; } .folha-carne { transform: none; } }
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) { .folha { animation: surgir linear both; animation-timeline: view(); animation-range: entry 0% entry 30%; } }
-  @keyframes surgir { from { opacity: .4; } to { opacity: 1; } }
+  @keyframes surgir { from { transform: translateY(.5rem); } to { transform: none; } }
 }
 @media (forced-colors: active) {
   body { background: Canvas; color: CanvasText; }
