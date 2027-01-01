@@ -181,3 +181,19 @@ Cadeia referência, decisão e evidência (reforço de 31/12/2026, arsenal é pa
 | microsoft/playwright (arsenal Testes) | teste real no navegador, console e axe nas três larguras | workflow Gate visual e scripts de console/axe |
 
 Referência pertinente sem aplicação reprova e corrige na mesma passada. N/A só por superfície inexistente, nomeado no log do projeto.
+
+## Passada ESP-08 a ESP-14 de 2027-01-01 (A204)
+
+Conferência de 2027-01-01 na base 59a93522e4ba: PWA que calcula o dia seguro de pagar conta em feriado, fim de semana e recesso bancário, com lembrete .ics. Cada linha traz veredito e onde está a prova.
+
+| Disciplina | Veredito | Evidência |
+| --- | --- | --- |
+| ESP-08 desktop | N/A | nenhum Electron; calculadora PWA no navegador |
+| ESP-09 IoT | N/A | sem firmware nem aparelho; calendário embutido versionado |
+| ESP-10 cloud e SRE | N/A | página estática local, 0 dependências vivas, decisão em docs/SLO.md |
+| ESP-11 ofensiva | N/A | sem cadastro, sem senha, sem conta |
+| ESP-12 defensiva e AppSec | PASSA | docs/REVISAO-DESENHO-SEGURANCA.md, PW.2 sobre recesso, feriado e sentido do deslocamento |
+| ESP-13 privacidade e LGPD | N/A | descrição e valor só no aparelho e no .ics, fronteira em PRIVACY.md |
+| ESP-14 QA | PASSA | teste de ramificações de motivoNaoUtil, ehDiaUtil e deslocarDiaUtil |
+
+Decisão exercitada no ESP-14: motivoNaoUtil e ehDiaUtil em src/lib/regras.js, que nomeiam recesso, feriado, sábado e domingo. Cobertura de ramificações mede alcance do teste, nunca prova de correção nem de requisito presente; ramificação não exercitada desta decisão: nenhuma conhecida após a passada.
